@@ -1,0 +1,6 @@
+{
+  "name": "EvidenceGuard",
+  "description": "Grounded compliance agent analyzing messy policies, documents, and transcripts with exact evidence citations and hallucination resistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
